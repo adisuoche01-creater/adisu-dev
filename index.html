@@ -458,19 +458,19 @@
         <!-- Right Column: Portrait Card with OPEN TO ROLES Badge & Stack Strip -->
         <div class="lg:col-span-5">
           <div class="surface-card p-5 sm:p-6 space-y-4">
-            <div class="flex items-center justify-between gap-2">
-              <span class="font-mono-code text-[11px] uppercase tracking-wider text-[var(--text-muted)]">PROFILE / IDENTITY</span>
-              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-mono-code text-[11px] font-bold bg-[var(--accent-gold-soft)] text-[var(--accent-gold-bright)] border border-[var(--accent-gold-border)]">
-                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-                OPEN TO ROLES
-              </span>
-            </div>
-
-            <!-- Clean Styled Monogram / Portrait Frame (Zero external image dependency) -->
+            <!-- Clean Styled Profile Photo Frame with AO Monogram Fallback -->
             <div class="relative rounded-2xl overflow-hidden border border-[var(--border-strong)] bg-gradient-to-br from-[#1b1b22] via-[#131318] to-[#0c0c0f] p-6 flex flex-col items-center justify-center text-center min-h-[240px]">
-              <div class="w-24 h-24 rounded-full bg-gradient-to-tr from-[#ca8a04] to-[#facc15] p-[3px] shadow-lg">
-                <div class="w-full h-full rounded-full bg-[#121216] flex items-center justify-center font-mono-code text-2xl font-black text-[var(--accent-gold-bright)] tracking-wider">
-                  AO
+              <div class="w-24 h-24 rounded-full bg-gradient-to-tr from-[#ca8a04] to-[#facc15] p-[3px] shadow-lg overflow-hidden flex items-center justify-center">
+                <div class="w-full h-full rounded-full bg-[#121216] overflow-hidden flex items-center justify-center">
+                  <img
+                    src="profile.jpg"
+                    alt="Adisu Oche Zemedkun Profile Photo"
+                    class="w-full h-full object-cover object-top block"
+                    onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                  />
+                  <span class="hidden font-mono-code text-2xl font-black text-[var(--accent-gold-bright)] tracking-wider">
+                    AO
+                  </span>
                 </div>
               </div>
               <div class="mt-4">
