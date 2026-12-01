@@ -1,103 +1,1426 @@
-# ADISU OCHE ZEMEDKUN
-**FULL-STACK SOFTWARE DEVELOPER & ASPIRING SYSTEM ADMINISTRATOR**  
-Fourth-Year Information Technology Student · Werabe University
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adisu Oche Zemedkun | Full-Stack Developer &amp; Aspiring System Administrator</title>
+  <!-- Load Tailwind CSS utility classes alongside custom theme design tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* =========================================================================
+       THEME CUSTOM PROPERTIES (DARK DEFAULT + LIGHT MODE SUPPORT)
+       Modeled after high-contrast obsidian & warm gold/amber editorial engineering theme
+       ========================================================================= */
+    :root {
+      --bg-primary: #0b0b0c;
+      --bg-secondary: #121215;
+      --bg-elevated: #18181d;
+      --bg-card: #141418;
+      --bg-card-hover: #1b1b21;
+      --bg-pill: #1f1f26;
+      --text-primary: #f5f5f7;
+      --text-secondary: #b4b4be;
+      --text-muted: #7c7c88;
+      --accent-gold: #eab308;
+      --accent-gold-bright: #facc15;
+      --accent-gold-soft: rgba(234, 179, 8, 0.14);
+      --accent-gold-border: rgba(234, 179, 8, 0.35);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.15);
+      --shadow-card: 0 18px 40px -18px rgba(0, 0, 0, 0.75);
+      --glow-gold: 0 0 28px rgba(234, 179, 8, 0.22);
+      --grid-line: rgba(255, 255, 255, 0.03);
+    }
 
-I am a fourth-year Information Technology student at Werabe University passionate about building practical full-stack web applications, database-driven systems, mobile/desktop tools, and reliable IT infrastructure. My long-term career goal is to grow into a System Administrator while delivering clean, dependable software solutions.
+    html[data-theme="light"] {
+      --bg-primary: #f6f6f8;
+      --bg-secondary: #ffffff;
+      --bg-elevated: #efeff3;
+      --bg-card: #ffffff;
+      --bg-card-hover: #fcfcfd;
+      --bg-pill: #f1f1f5;
+      --text-primary: #111115;
+      --text-secondary: #4a4a55;
+      --text-muted: #6e6e7c;
+      --accent-gold: #ca8a04;
+      --accent-gold-bright: #b45309;
+      --accent-gold-soft: rgba(202, 138, 4, 0.12);
+      --accent-gold-border: rgba(202, 138, 4, 0.36);
+      --border-subtle: rgba(17, 17, 21, 0.08);
+      --border-strong: rgba(17, 17, 21, 0.16);
+      --shadow-card: 0 14px 32px -14px rgba(17, 17, 21, 0.1);
+      --glow-gold: 0 0 24px rgba(202, 138, 4, 0.15);
+      --grid-line: rgba(17, 17, 21, 0.035);
+    }
 
-- **Location:** Werabe, Ethiopia
-- **Email:** adisuoche01@gmail.com
-- **Phone / WhatsApp:** +251 930 156 102
-- **Status:** OPEN TO ROLES · INTERNSHIPS · JUNIOR DEV & IT SUPPORT
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
 
----
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      background-image:
+        radial-gradient(circle at 80% 10%, var(--accent-gold-soft), transparent 42%),
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+      background-size: 100% 100%, 44px 44px, 44px 44px;
+      transition: background-color 0.25s ease, color 0.25s ease;
+      overflow-x: hidden;
+    }
 
-## Quick Stats Overview
-- **3.40 / 4.00** — Current CGPA (B.Sc. in Information Technology, 4th Year)
-- **6+ Projects** — Web, Database, Desktop & Mobile Builds
-- **2+ Verified Certs** — Udacity (5 Million Ethiopian Coders & Data Fundamentals)
-- **System Admin** — Target Infrastructure & Operations Track
+    .font-mono-code {
+      font-family: 'JetBrains Mono', monospace;
+    }
 
----
+    /* Surface & Card Styling */
+    .surface-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.22s ease, border-color 0.22s ease, background-color 0.22s ease, box-shadow 0.22s ease;
+    }
 
-## 01 / SELECTED WORKS — Featured Projects & Systems
-*Filters: `ALL` · `WEB APP` · `FULL-STACK` · `DESKTOP & SYSTEMS` · `MOBILE APPS`*
+    .surface-card:hover {
+      border-color: var(--accent-gold-border);
+      background-color: var(--bg-card-hover);
+      transform: translateY(-2px);
+    }
 
-### 1. Bank Management System (`DESKTOP & SYSTEMS` · `2025`)
-Structured database and application system designed to organize customer records and account data while modeling deposits, withdrawals, balance inquiries, and transaction history.
-- **Tech Stack:** `MySQL` `SQL` `phpMyAdmin` `Database Design` `Programming`
-- **Highlight:** Structured relational tables and transaction flow logic for reliable account tracking.
+    .surface-elevated {
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+    }
 
-### 2. Library Management System (`FULL-STACK` · `WEB APP` · `2025`)
-Web and database-backed library system supporting book catalog management, member records, borrowing and return tracking, search/availability status, and role-based views.
-- **Tech Stack:** `HTML5` `CSS3` `JavaScript` `PHP` `MySQL` `XAMPP`
-- **Highlight:** End-to-end CRUD workflows connecting user interface forms with a MySQL database.
+    .tag-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      background-color: var(--bg-pill);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-subtle);
+    }
 
-### 3. Werabe Pharmacy Management System (`WEB APP` · `2026`)
-Web-based pharmacy management platform tailored for local pharmacy operations, focusing on medicine inventory, stock tracking, sales records, and structured database management.
-- **Tech Stack:** `HTML5` `CSS3` `JavaScript` `PHP` `MySQL` `XAMPP`
-- **Highlight:** Designed for practical inventory visibility and organized record keeping.
+    .tag-gold {
+      background-color: var(--accent-gold-soft);
+      color: var(--accent-gold-bright);
+      border: 1px solid var(--accent-gold-border);
+    }
 
-### 4. Adisu.Dev Personal Developer Portfolio (`WEB APP` · `2026`)
-Personal full-stack developer portfolio showcasing projects, technical capabilities, certifications, downloadable CV, QR quick access, and interactive contact sections.
-- **Tech Stack:** `HTML5` `CSS3` `JavaScript` `GitHub Pages` `PHP` `MySQL`
-- **Highlight:** Responsive layout with direct CV access and structured project presentation.
+    .btn-gold {
+      background: linear-gradient(135deg, #facc15 0%, #eab308 100%);
+      color: #0b0b0c;
+      font-weight: 700;
+      border: 1px solid rgba(250, 204, 21, 0.65);
+      box-shadow: var(--glow-gold);
+      transition: transform 0.18s ease, filter 0.18s ease;
+    }
 
-### 5. Multi-Form VB.NET & Java Swing Suite (`DESKTOP & SYSTEMS` · `2025–2026`)
-Desktop software builds including a multi-form Visual Basic (.NET) MDI application (number/quadratic modules and MySQL authentication/reset flow) and a Java Swing Brick Breaker game with multiple levels, modes, and score tracking.
-- **Tech Stack:** `VB.NET` `Java` `Swing` `MySQL` `Visual Studio` `NetBeans`
-- **Highlight:** Event-driven UI logic, multi-window navigation, and score/state management.
+    .btn-gold:hover {
+      filter: brightness(1.06);
+      transform: translateY(-1px);
+    }
 
-### 6. Android Utility Apps — Scientific Calculator & Speech-to-Text (`MOBILE APPS` · `2026`)
-Mobile applications built on Android featuring arithmetic and trigonometric functions (`sin`, `cos`, `tan`) alongside a Java `RecognizerIntent` speech-to-text utility.
-- **Tech Stack:** `Android Studio` `Sketchware Pro` `Java` `Speech Recognition`
-- **Highlight:** Practical mobile utilities built for fast everyday use on Android devices.
+    .btn-secondary {
+      background-color: var(--bg-elevated);
+      color: var(--text-primary);
+      border: 1px solid var(--border-strong);
+      font-weight: 600;
+      transition: border-color 0.18s ease, background-color 0.18s ease, transform 0.18s ease;
+    }
 
----
+    .btn-secondary:hover {
+      border-color: var(--accent-gold-border);
+      background-color: var(--bg-card-hover);
+      transform: translateY(-1px);
+    }
 
-## 02 / CAPABILITIES — Technical Skills & Tools
+    /* Category Filter Active State */
+    .filter-btn {
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      border: 1px solid var(--border-subtle);
+      background-color: var(--bg-elevated);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
 
-### Programming & Web Development
-- **HTML5 & CSS3** — Responsive layouts, clean UI styling, cross-screen adaptability
-- **JavaScript** — DOM interaction, client-side validation, dynamic UI behavior
-- **PHP** — Server-side request handling, form processing, database integration
-- **Java, C# & VB.NET** — Object-oriented logic, desktop forms, application modules
+    .filter-btn:hover {
+      border-color: var(--accent-gold-border);
+      color: var(--text-primary);
+    }
 
-### Databases, Networking & Systems
-- **MySQL, SQL & phpMyAdmin** — Relational schema design, queries, backup/export, CRUD operations
-- **Networking & System Basics** — IP/network fundamentals, Cisco VLAN concepts, Windows OS & disk/partition management, troubleshooting
-- **Development & Creative Tools** — VS Code, NetBeans, Visual Studio, XAMPP, Git, GitHub, Android Studio, Sketchware Pro, TrebEdit, Figma, CapCut
+    .filter-btn.active {
+      background: linear-gradient(135deg, #facc15 0%, #eab308 100%);
+      color: #0b0b0c;
+      border-color: #eab308;
+      box-shadow: var(--glow-gold);
+    }
 
----
+    /* Progress Bar Styling */
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      background-color: var(--bg-pill);
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+    }
 
-## 03 / BACKGROUND — Academic, Leadership & Community
+    .progress-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #ca8a04 0%, #facc15 100%);
+      transition: width 0.6s ease;
+    }
 
-### B.Sc. in Information Technology (In Progress) — Werabe University
-- **Academic Standing:** Fourth-Year Undergraduate · CGPA `3.40 / 4.00` · Werabe, Ethiopia
-- **Core Areas:** Database Systems, Web Development, Software Engineering, Computer Networks, Operating Systems & Information Systems
-- **Secondary Education:** Completed secondary schooling at Yakma Secondary School (ያክማ ሁለተኛ ደረጃ ትምህርት ቤት)
+    /* Mobile Drawer Backdrop */
+    .drawer-backdrop {
+      backdrop-filter: blur(6px);
+      background-color: rgba(0, 0, 0, 0.65);
+    }
 
-### Community, Content & Technical Growth
-- **Digital Media & Knowledge Sharing:** Curating educational, historical, and analytical posts across Telegram channels (`ወርቃማው ድርሳን ሚዲያ`, `የእውቀት አውድማ`, and `ጎል አድማስ`).
-- **Continuous Skill Building:** Active practice in touch-typing, system/disk administration, networking fundamentals, and full-stack web projects.
+    /* Print Styles for Clean CV / Resume Export */
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #111111 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .surface-card, .surface-elevated {
+        box-shadow: none !important;
+        border: 1px solid #d4d4d8 !important;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- =====================================================================
+       TOP NAVIGATION BAR (Monogram AO, Section Links, Theme Toggle, Resume)
+       ===================================================================== -->
+  <header class="sticky top-0 z-40 no-print border-b border-[var(--border-subtle)] bg-[var(--bg-primary)]/90 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- Brand Monogram AO -->
+      <a href="#top" class="flex items-center gap-3 group focus:outline-none">
+        <span class="w-10 h-10 rounded-xl flex items-center justify-center font-mono-code font-extrabold text-sm tracking-tight bg-[var(--accent-gold-soft)] text-[var(--accent-gold-bright)] border border-[var(--accent-gold-border)] group-hover:scale-105 transition-transform">
+          AO
+        </span>
+        <div class="leading-tight">
+          <div class="font-bold text-sm sm:text-base tracking-tight text-[var(--text-primary)]">
+            ADISU OCHE<span class="text-[var(--accent-gold)]">.</span>
+          </div>
+          <div class="font-mono-code text-[10px] uppercase tracking-widest text-[var(--text-muted)]">
+            Full-Stack &amp; SysAdmin
+          </div>
+        </div>
+      </a>
 
----
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-1">
+        <a href="#about" class="px-3 py-2 rounded-lg font-mono-code text-xs font-semibold tracking-wider text-[var(--text-secondary)] hover:text-[var(--accent-gold-bright)] hover:bg-[var(--bg-elevated)] transition-colors">ABOUT</a>
+        <a href="#projects" class="px-3 py-2 rounded-lg font-mono-code text-xs font-semibold tracking-wider text-[var(--text-secondary)] hover:text-[var(--accent-gold-bright)] hover:bg-[var(--bg-elevated)] transition-colors">PROJECTS</a>
+        <a href="#skills" class="px-3 py-2 rounded-lg font-mono-code text-xs font-semibold tracking-wider text-[var(--text-secondary)] hover:text-[var(--accent-gold-bright)] hover:bg-[var(--bg-elevated)] transition-colors">SKILLS</a>
+        <a href="#education" class="px-3 py-2 rounded-lg font-mono-code text-xs font-semibold tracking-wider text-[var(--text-secondary)] hover:text-[var(--accent-gold-bright)] hover:bg-[var(--bg-elevated)] transition-colors">EDUCATION</a>
+        <a href="#certifications" class="px-3 py-2 rounded-lg font-mono-code text-xs font-semibold tracking-wider text-[var(--text-secondary)] hover:text-[var(--accent-gold-bright)] hover:bg-[var(--bg-elevated)] transition-colors">CERTIFICATIONS</a>
+        <a href="#contact" class="px-3 py-2 rounded-lg font-mono-code text-xs font-semibold tracking-wider text-[var(--text-secondary)] hover:text-[var(--accent-gold-bright)] hover:bg-[var(--bg-elevated)] transition-colors">CONTACT</a>
+      </nav>
 
-## 04 / CREDENTIALS — Certifications
+      <!-- Right Action Controls -->
+      <div class="flex items-center gap-2">
+        <button
+          id="themeToggleBtn"
+          type="button"
+          aria-label="Toggle Light or Dark Theme"
+          class="w-10 h-10 rounded-xl flex items-center justify-center border border-[var(--border-strong)] bg-[var(--bg-elevated)] text-[var(--text-primary)] hover:border-[var(--accent-gold-border)] transition-colors"
+          title="Switch Dark / Light Mode"
+        >
+          <!-- Sun / Moon Icon toggled via JS -->
+          <span id="themeIcon" class="text-base leading-none">☀️</span>
+        </button>
 
-### #01 · Android Developer Fundamentals (`2025`)
-- **Issuer:** Udacity — 5 Million Ethiopian Coders Initiative (November 20, 2025)
-- **Focus:** `Android Basics` `App Structure` `Mobile Development` `Foundational Coding`
+        <button
+          id="openResumeTopBtn"
+          type="button"
+          class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl font-mono-code text-xs font-bold btn-gold"
+        >
+          <span>RESUME</span>
+          <span>↗</span>
+        </button>
 
-### #02 · Data Fundamentals (`2026`)
-- **Issuer:** Udacity — Global Chapters – Ethiopia (April 30, 2026)
-- **Focus:** `Data Concepts` `Structured Data` `Analytical Thinking` `Data Workflows`
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          aria-label="Open Navigation Drawer"
+          class="lg:hidden w-10 h-10 rounded-xl flex items-center justify-center border border-[var(--border-strong)] bg-[var(--bg-elevated)] text-[var(--text-primary)] hover:border-[var(--accent-gold-border)]"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
 
----
+  <!-- =====================================================================
+       SLIDE-OUT NAVIGATION DRAWER (Mobile & Quick Section Access)
+       ===================================================================== -->
+  <div id="navDrawer" class="fixed inset-0 z-50 hidden no-print" role="dialog" aria-modal="true" aria-label="Menu Drawer">
+    <div id="drawerBackdrop" class="fixed inset-0 drawer-backdrop"></div>
+    <aside class="fixed right-0 top-0 bottom-0 w-80 max-w-[88vw] bg-[var(--bg-secondary)] border-l border-[var(--border-strong)] p-5 flex flex-col justify-between overflow-y-auto">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b border-[var(--border-subtle)]">
+          <div class="flex items-center gap-2.5">
+            <span class="w-9 h-9 rounded-lg flex items-center justify-center font-mono-code font-bold text-xs bg-[var(--accent-gold-soft)] text-[var(--accent-gold-bright)] border border-[var(--accent-gold-border)]">AO</span>
+            <div>
+              <div class="font-bold text-sm">Adisu Oche</div>
+              <div class="font-mono-code text-[10px] text-[var(--text-muted)]">PORTFOLIO MENU</div>
+            </div>
+          </div>
+          <button id="closeDrawerBtn" type="button" aria-label="Close Menu" class="w-9 h-9 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] flex items-center justify-center text-sm font-bold">✕</button>
+        </div>
 
-## 05 / CONTACT & FOOTER
-- **Email:** adisuoche01@gmail.com
-- **Phone / WhatsApp:** +251 930 156 102
-- **Location:** Werabe University, Werabe, Ethiopia
-- **Links:** GitHub · Telegram · Resume (PDF)
+        <div class="mt-4">
+          <div class="font-mono-code text-[11px] uppercase tracking-wider text-[var(--text-muted)] mb-2">Sections</div>
+          <div class="flex flex-col gap-1.5">
+            <a href="#about" class="drawer-link px-3.5 py-2.5 rounded-xl font-mono-code text-xs font-semibold bg-[var(--bg-elevated)] hover:border-[var(--accent-gold-border)] border border-[var(--border-subtle)]">00 · ABOUT</a>
+            <a href="#projects" class="drawer-link px-3.5 py-2.5 rounded-xl font-mono-code text-xs font-semibold bg-[var(--bg-elevated)] hover:border-[var(--accent-gold-border)] border border-[var(--border-subtle)]">01 · SELECTED WORKS</a>
+            <a href="#skills" class="drawer-link px-3.5 py-2.5 rounded-xl font-mono-code text-xs font-semibold bg-[var(--bg-elevated)] hover:border-[var(--accent-gold-border)] border border-[var(--border-subtle)]">02 · CAPABILITIES</a>
+            <a href="#education" class="drawer-link px-3.5 py-2.5 rounded-xl font-mono-code text-xs font-semibold bg-[var(--bg-elevated)] hover:border-[var(--accent-gold-border)] border border-[var(--border-subtle)]">03 · BACKGROUND</a>
+            <a href="#certifications" class="drawer-link px-3.5 py-2.5 rounded-xl font-mono-code text-xs font-semibold bg-[var(--bg-elevated)] hover:border-[var(--accent-gold-border)] border border-[var(--border-subtle)]">04 · CREDENTIALS</a>
+            <a href="#contact" class="drawer-link px-3.5 py-2.5 rounded-xl font-mono-code text-xs font-semibold bg-[var(--bg-elevated)] hover:border-[var(--accent-gold-border)] border border-[var(--border-subtle)]">05 · CONTACT</a>
+          </div>
+        </div>
 
-*© 2026 Adisu Oche Zemedkun · Full-Stack Developer & Aspiring System Administrator*
+        <div class="mt-5">
+          <button id="openResumeDrawerBtn" type="button" class="w-full py-3 px-4 rounded-xl font-mono-code text-xs font-bold btn-gold flex items-center justify-center gap-2">
+            <span>VIEW / DOWNLOAD RESUME PDF</span>
+            <span>↓</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="pt-4 border-t border-[var(--border-subtle)] font-mono-code text-[11px] text-[var(--text-muted)]">
+        Werabe University · Ethiopia<br />
+        adisuoche01@gmail.com
+      </div>
+    </aside>
+  </div>
+
+  <!-- =====================================================================
+       MAIN CONTENT CONTAINER
+       ===================================================================== -->
+  <main id="top" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-16 space-y-20">
+
+    <!-- -------------------------------------------------------------------
+         HERO SECTION (About, Contact Badges, CTAs, Stats & Portrait Frame)
+         ------------------------------------------------------------------- -->
+    <section id="about" class="space-y-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-center">
+        <!-- Left Column: Role Badge, Name, Title, Intro, Contact & Actions -->
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full font-mono-code text-xs font-semibold bg-[var(--accent-gold-soft)] text-[var(--accent-gold-bright)] border border-[var(--accent-gold-border)]">
+            <span class="w-2 h-2 rounded-full bg-[var(--accent-gold-bright)]"></span>
+            <span>WERABE UNIVERSITY · 4TH YEAR B.SC. IT</span>
+          </div>
+
+          <div class="space-y-2">
+            <p class="font-mono-code text-sm text-[var(--text-secondary)]">Hi, I’m</p>
+            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.08] text-[var(--text-primary)]">
+              Adisu Oche Zemedkun<span class="text-[var(--accent-gold)]">.</span>
+            </h1>
+            <div class="pt-1 font-mono-code text-xs sm:text-sm font-bold tracking-wider uppercase text-[var(--accent-gold-bright)] border-l-2 border-[var(--accent-gold)] pl-3">
+              FULL-STACK SOFTWARE DEVELOPER &amp; ASPIRING SYSTEM ADMINISTRATOR
+            </div>
+          </div>
+
+          <p class="text-sm sm:text-base leading-relaxed text-[var(--text-secondary)] max-w-2xl">
+            Fourth-Year IT Student at Werabe University, Ethiopia. Focused on Frontend &amp; Backend development, building Web &amp; Database Systems, and working toward a career as a System Administrator through Problem Solving, Continuous Learning, Team Collaboration, and Technology Enthusiasm.
+          </p>
+
+          <!-- Focus / Projects / Goal Summary Row -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-1">
+            <div class="surface-elevated p-3">
+              <div class="font-mono-code text-[10px] uppercase tracking-wider text-[var(--accent-gold-bright)]">FOCUS</div>
+              <div class="text-xs font-bold text-[var(--text-primary)] mt-0.5">Frontend &amp; Backend</div>
+            </div>
+            <div class="surface-elevated p-3">
+              <div class="font-mono-code text-[10px] uppercase tracking-wider text-[var(--accent-gold-bright)]">PROJECTS</div>
+              <div class="text-xs font-bold text-[var(--text-primary)] mt-0.5">Web &amp; Database Systems</div>
+            </div>
+            <div class="surface-elevated p-3">
+              <div class="font-mono-code text-[10px] uppercase tracking-wider text-[var(--accent-gold-bright)]">GOAL</div>
+              <div class="text-xs font-bold text-[var(--text-primary)] mt-0.5">System Administrator</div>
+            </div>
+          </div>
+
+          <!-- Direct Contact Quick Chips -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-1">
+            <button
+              type="button"
+              data-copy="adisuoche01@gmail.com"
+              class="copy-chip surface-elevated px-3.5 py-2.5 text-left flex items-center gap-2.5 hover:border-[var(--accent-gold-border)] transition-colors"
+              title="Click to copy email"
+            >
+              <span class="text-[var(--accent-gold-bright)] font-mono-code text-sm">@</span>
+              <span class="text-xs font-medium truncate text-[var(--text-primary)]">adisuoche01@gmail.com</span>
+            </button>
+
+            <button
+              type="button"
+              data-copy="+251 930 156 102"
+              class="copy-chip surface-elevated px-3.5 py-2.5 text-left flex items-center gap-2.5 hover:border-[var(--accent-gold-border)] transition-colors"
+              title="Click to copy phone number"
+            >
+              <span class="text-[var(--accent-gold-bright)] font-mono-code text-sm">☎</span>
+              <span class="text-xs font-medium text-[var(--text-primary)]">+251 930 156 102</span>
+            </button>
+
+            <a
+              href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ7aIFDZQJsxcR9tlm6F-VhW4"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="surface-elevated px-3.5 py-2.5 flex items-center gap-2.5 hover:border-[var(--accent-gold-border)] transition-colors"
+              title="Open Werabe University on Google Maps"
+            >
+              <span class="text-[var(--accent-gold-bright)] font-mono-code text-sm">⌖</span>
+              <span class="text-xs font-medium text-[var(--text-secondary)] truncate">Werabe, Ethiopia ↗</span>
+            </a>
+          </div>
+
+          <!-- Core Traits Strip -->
+          <div class="flex flex-wrap gap-1.5 pt-1">
+            <span class="tag-pill font-mono-code text-[11px]">Problem Solving</span>
+            <span class="tag-pill font-mono-code text-[11px]">Continuous Learning</span>
+            <span class="tag-pill font-mono-code text-[11px]">Team Collaboration</span>
+            <span class="tag-pill font-mono-code text-[11px]">Technology Enthusiast</span>
+          </div>
+
+          <!-- Primary CTA Buttons -->
+          <div class="flex flex-wrap items-center gap-3 pt-1 no-print">
+            <a href="#projects" class="px-5 py-3 rounded-xl font-mono-code text-xs sm:text-sm btn-gold inline-flex items-center gap-2">
+              <span>SELECTED WORKS</span>
+              <span>›</span>
+            </a>
+            <button id="openResumeHeroBtn" type="button" class="px-5 py-3 rounded-xl font-mono-code text-xs sm:text-sm btn-secondary inline-flex items-center gap-2">
+              <span>RESUME PDF</span>
+              <span>↓</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Column: Portrait Card with OPEN TO ROLES Badge & Stack Strip -->
+        <div class="lg:col-span-5">
+          <div class="surface-card p-5 sm:p-6 space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-mono-code text-[11px] uppercase tracking-wider text-[var(--text-muted)]">PROFILE / IDENTITY</span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-mono-code text-[11px] font-bold bg-[var(--accent-gold-soft)] text-[var(--accent-gold-bright)] border border-[var(--accent-gold-border)]">
+                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                OPEN TO ROLES
+              </span>
+            </div>
+
+            <!-- Clean Styled Monogram / Portrait Frame (Zero external image dependency) -->
+            <div class="relative rounded-2xl overflow-hidden border border-[var(--border-strong)] bg-gradient-to-br from-[#1b1b22] via-[#131318] to-[#0c0c0f] p-6 flex flex-col items-center justify-center text-center min-h-[240px]">
+              <div class="w-24 h-24 rounded-full bg-gradient-to-tr from-[#ca8a04] to-[#facc15] p-[3px] shadow-lg">
+                <div class="w-full h-full rounded-full bg-[#121216] flex items-center justify-center font-mono-code text-2xl font-black text-[var(--accent-gold-bright)] tracking-wider">
+                  AO
+                </div>
+              </div>
+              <div class="mt-4">
+                <div class="font-bold text-lg text-white">Adisu Oche Zemedkun</div>
+                <div class="font-mono-code text-xs text-[#eab308] mt-0.5">FOURTH-YEAR IT STUDENT · WERABE UNIVERSITY</div>
+                <p class="text-xs text-[#a1a1aa] mt-2 max-w-xs">
+                  Frontend &amp; Backend · Web &amp; Database Systems · Aspiring System Administrator
+                </p>
+              </div>
+            </div>
+
+            <!-- Core Stack Badges -->
+            <div class="flex flex-wrap gap-1.5">
+              <span class="tag-pill font-mono-code text-[11px]">HTML5 / CSS3 / JS</span>
+              <span class="tag-pill font-mono-code text-[11px]">PHP / MYSQL / SQL</span>
+              <span class="tag-pill font-mono-code text-[11px]">JAVA / C# / VB.NET</span>
+              <span class="tag-pill font-mono-code text-[11px]">VLAN / WINDOWS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Stats Grid (4 Cards) -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="surface-card p-4 sm:p-5">
+          <div class="font-mono-code text-2xl sm:text-3xl font-extrabold text-[var(--accent-gold-bright)]">4TH YEAR</div>
+          <div class="font-mono-code text-xs font-bold uppercase tracking-wider text-[var(--text-primary)] mt-1">B.SC. IT PROGRAM</div>
+          <div class="text-xs text-[var(--text-muted)] mt-0.5">Werabe University · In Progress</div>
+        </div>
+
+        <div class="surface-card p-4 sm:p-5">
+          <div class="font-mono-code text-2xl sm:text-3xl font-extrabold text-[var(--text-primary)]">2</div>
+          <div class="font-mono-code text-xs font-bold uppercase tracking-wider text-[var(--text-primary)] mt-1">FEATURED PROJECTS</div>
+          <div class="text-xs text-[var(--text-muted)] mt-0.5">Database &amp; Web Applications</div>
+        </div>
+
+        <div class="surface-card p-4 sm:p-5">
+          <div class="font-mono-code text-2xl sm:text-3xl font-extrabold text-[var(--text-primary)]">2</div>
+          <div class="font-mono-code text-xs font-bold uppercase tracking-wider text-[var(--text-primary)] mt-1">UDACITY CERTS</div>
+          <div class="text-xs text-[var(--text-muted)] mt-0.5">Android &amp; Data Fundamentals</div>
+        </div>
+
+        <div class="surface-card p-4 sm:p-5">
+          <div class="font-mono-code text-2xl sm:text-3xl font-extrabold text-[var(--accent-gold-bright)]">6</div>
+          <div class="font-mono-code text-xs font-bold uppercase tracking-wider text-[var(--text-primary)] mt-1">CORE SERVICES</div>
+          <div class="text-xs text-[var(--text-muted)] mt-0.5">Web, DB, Support &amp; Networks</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------------
+         SECTION 01 / SELECTED WORKS (Filterable Project Cards)
+         ------------------------------------------------------------------- -->
+    <section id="projects" class="space-y-6">
+      <div class="space-y-2">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full font-mono-code text-xs font-bold bg-[var(--accent-gold-soft)] text-[var(--accent-gold-bright)] border border-[var(--accent-gold-border)]">
+          <span>01 / SELECTED WORKS</span>
+        </div>
+        <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight">
+          Featured Projects &amp; <span class="text-[var(--accent-gold-bright)]">Systems</span>
+        </h2>
+        <p class="text-sm sm:text-base text-[var(--text-secondary)] max-w-2xl">
+          Projects built across database applications and web applications using MySQL, programming logic, and PHP.
+        </p>
+      </div>
+
+      <!-- Filter Bar + Search -->
+      <div class="surface-card p-4 flex flex-col md:flex-row md:items-center justify-between gap-3 no-print">
+        <div id="projectFilterBar" class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="ALL">ALL (2)</button>
+          <button type="button" class="filter-btn" data-filter="DATABASE APPLICATION">DATABASE APPLICATION</button>
+          <button type="button" class="filter-btn" data-filter="WEB APPLICATION">WEB APPLICATION</button>
+          <button type="button" class="filter-btn" data-filter="MYSQL">MYSQL</button>
+          <button type="button" class="filter-btn" data-filter="PHP">PHP</button>
+        </div>
+
+        <div class="relative w-full md:w-64">
+          <input
+            id="projectSearchInput"
+            type="search"
+            placeholder="Search stack or project..."
+            aria-label="Search projects"
+            class="w-full px-3.5 py-2 rounded-xl text-xs sm:text-sm bg-[var(--bg-elevated)] border border-[var(--border-subtle)] text-[var(--text-primary)] placeholder-[var(--text-muted)] focus:outline-none focus:border-[var(--accent-gold-border)]"
+          />
+        </div>
+      </div>
+
+      <!-- Projects Grid (Populated & Filtered via JS) -->
+      <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+    </section>
+
+    <!-- -------------------------------------------------------------------
+         SECTION 02 / CAPABILITIES (Interactive View Tabs: Skills, Services, Journal)
+         ------------------------------------------------------------------- -->
+    <section id="skills" class="space-y-6">
+      <div class="space-y-2">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full font-mono-code text-xs font-bold bg-[var(--accent-gold-soft)] text-[var(--accent-gold-bright)] border border-[var(--accent-gold-border)]">
+          <span>02 / CAPABILITIES</span>
+        </div>
+        <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight">
+          Skills, Services &amp; <span class="text-[var(--accent-gold-bright)]">Learning Journal</span>
+        </h2>
+        <p class="text-sm sm:text-base text-[var(--text-secondary)] max-w-2xl">
+          Switch between technical skill categories, offered services &amp; capabilities, and learning journal notes.
+        </p>
+      </div>
+
+      <!-- Interactive Tabs Bar -->
+      <div id="capabilityTabsBar" class="surface-card p-3 flex flex-wrap items-center gap-2 no-print" role="tablist" aria-label="Capabilities Views">
+        <button type="button" role="tab" aria-selected="true" class="filter-btn active" data-cap-tab="SKILLS">TECHNICAL SKILLS</button>
+        <button type="button" role="tab" aria-selected="false" class="filter-btn" data-cap-tab="SERVICES">SERVICES &amp; CAPABILITIES (6)</button>
+        <button type="button" role="tab" aria-selected="false" class="filter-btn" data-cap-tab="JOURNAL">LEARNING JOURNAL NOTES (3)</button>
+      </div>
+
+      <!-- Tab Panel 1: Technical Skills -->
+      <div id="capTabSkills" class="space-y-5">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div class="surface-card p-5 space-y-3.5">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-base">Frontend Development</h3>
+              <span class="tag-pill tag-gold font-mono-code text-[10px]">FRONTEND</span>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs font-semibold mb-1.5">
+                <span>UI &amp; Responsive Web</span>
+                <span class="font-mono-code text-[var(--accent-gold-bright)]">86%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width: 86%;"></div></div>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="tag-pill font-mono-code text-[11px]">HTML5</span>
+              <span class="tag-pill font-mono-code text-[11px]">CSS3</span>
+              <span class="tag-pill font-mono-code text-[11px]">JavaScript</span>
+              <span class="tag-pill font-mono-code text-[11px]">Responsive Design</span>
+            </div>
+          </div>
+
+          <div class="surface-card p-5 space-y-3.5">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-base">Backend &amp; Programming</h3>
+              <span class="tag-pill font-mono-code text-[10px]">BACKEND</span>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs font-semibold mb-1.5">
+                <span>Server &amp; Application Logic</span>
+                <span class="font-mono-code text-[var(--accent-gold-bright)]">82%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width: 82%;"></div></div>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="tag-pill font-mono-code text-[11px]">PHP</span>
+              <span class="tag-pill font-mono-code text-[11px]">Java</span>
+              <span class="tag-pill font-mono-code text-[11px]">C#</span>
+              <span class="tag-pill font-mono-code text-[11px]">VB.NET</span>
+            </div>
+          </div>
+
+          <div class="surface-card p-5 space-y-3.5">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-base">Database Technologies</h3>
+              <span class="tag-pill tag-gold font-mono-code text-[10px]">DATA</span>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs font-semibold mb-1.5">
+                <span>Relational Data &amp; Queries</span>
+                <span class="font-mono-code text-[var(--accent-gold-bright)]">85%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width: 85%;"></div></div>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="tag-pill font-mono-code text-[11px]">MySQL</span>
+              <span class="tag-pill font-mono-code text-[11px]">SQL</span>
+              <span class="tag-pill font-mono-code text-[11px]">phpMyAdmin</span>
+              <span class="tag-pill font-mono-code text-[11px]">Database Design</span>
+            </div>
+          </div>
+
+          <div class="surface-card p-5 space-y-3.5">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-base">Networking &amp; Systems</h3>
+              <span class="tag-pill font-mono-code text-[10px]">SYSADMIN</span>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs font-semibold mb-1.5">
+                <span>Networks, VLANs &amp; Windows</span>
+                <span class="font-mono-code text-[var(--accent-gold-bright)]">78%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width: 78%;"></div></div>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="tag-pill font-mono-code text-[11px]">Networking Basics</span>
+              <span class="tag-pill font-mono-code text-[11px]">Cisco VLAN Basics</span>
+              <span class="tag-pill font-mono-code text-[11px]">Windows Troubleshooting</span>
+            </div>
+          </div>
+
+          <div class="surface-card p-5 space-y-3.5">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-base">Tools &amp; Version Control</h3>
+              <span class="tag-pill font-mono-code text-[10px]">WORKFLOW</span>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs font-semibold mb-1.5">
+                <span>Editors, Local Server &amp; Git</span>
+                <span class="font-mono-code text-[var(--accent-gold-bright)]">84%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width: 84%;"></div></div>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="tag-pill font-mono-code text-[11px]">VS Code</span>
+              <span class="tag-pill font-mono-code text-[11px]">XAMPP</span>
+              <span class="tag-pill font-mono-code text-[11px]">Git</span>
+              <span class="tag-pill font-mono-code text-[11px]">GitHub</span>
+            </div>
+          </div>
+
+          <div class="surface-card p-5 space-y-3.5">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-base">Mobile &amp; Other Tools</h3>
+              <span class="tag-pill font-mono-code text-[10px]">MOBILE</span>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs font-semibold mb-1.5">
+                <span>Android Prototyping &amp; Builders</span>
+                <span class="font-mono-code text-[var(--accent-gold-bright)]">75%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width: 75%;"></div></div>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="tag-pill font-mono-code text-[11px]">Android Studio</span>
+              <span class="tag-pill font-mono-code text-[11px]">Sketchware Pro</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Panel 2: Services & Capabilities (6 Items) -->
+      <div id="capTabServices" class="hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="surface-card p-5 space-y-2">
+          <span class="font-mono-code text-[11px] font-bold text-[var(--accent-gold-bright)]">01 / SERVICE</span>
+          <h3 class="text-base font-bold">Frontend Web Development</h3>
+          <p class="text-xs sm:text-sm text-[var(--text-secondary)]">Building clean, structured, and responsive web interfaces using HTML5, CSS3, and JavaScript.</p>
+        </div>
+        <div class="surface-card p-5 space-y-2">
+          <span class="font-mono-code text-[11px] font-bold text-[var(--accent-gold-bright)]">02 / SERVICE</span>
+          <h3 class="text-base font-bold">Backend Application Development</h3>
+          <p class="text-xs sm:text-sm text-[var(--text-secondary)]">Developing server-side logic and structured application workflows with PHP and core programming languages.</p>
+        </div>
+        <div class="surface-card p-5 space-y-2">
+          <span class="font-mono-code text-[11px] font-bold text-[var(--accent-gold-bright)]">03 / SERVICE</span>
+          <h3 class="text-base font-bold">Database Development</h3>
+          <p class="text-xs sm:text-sm text-[var(--text-secondary)]">Designing database schemas, writing SQL queries, and managing tables via MySQL and phpMyAdmin.</p>
+        </div>
+        <div class="surface-card p-5 space-y-2">
+          <span class="font-mono-code text-[11px] font-bold text-[var(--accent-gold-bright)]">04 / SERVICE</span>
+          <h3 class="text-base font-bold">IT Support Fundamentals</h3>
+          <p class="text-xs sm:text-sm text-[var(--text-secondary)]">Assisting with Windows troubleshooting, local development environments, and practical day-to-day technical support.</p>
+        </div>
+        <div class="surface-card p-5 space-y-2">
+          <span class="font-mono-code text-[11px] font-bold text-[var(--accent-gold-bright)]">05 / SERVICE</span>
+          <h3 class="text-base font-bold">Networking Fundamentals</h3>
+          <p class="text-xs sm:text-sm text-[var(--text-secondary)]">Applying foundational computer networking concepts and Cisco VLAN basics for organized connectivity.</p>
+        </div>
+        <div class="surface-card p-5 space-y-2">
+          <span class="font-mono-code text-[11px] font-bold text-[var(--accent-gold-bright)]">06 / SERVICE</span>
+          <h3 class="text-base font-bold">Website Maintenance</h3>
+          <p class="text-xs sm:text-sm text-[var(--text-secondary)]">Updating web content, fixing layout or script issues, and keeping existing web projects reliable.</p>
+        </div>
+      </div>
+
+      <!-- Tab Panel 3: Learning Journal Notes (3 Items) -->
+      <div id="capTabJournal" class="hidden grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="surface-card p-5 sm:p-6 space-y-2.5">
+          <span class="tag-pill tag-gold font-mono-code text-[10px] font-bold">WEB DEVELOPMENT</span>
+          <h3 class="text-lg font-bold">Building Better Full-Stack Applications</h3>
+          <p class="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
+            Notes on connecting responsive frontend views cleanly with backend logic and structured relational databases.
+          </p>
+        </div>
+        <div class="surface-card p-5 sm:p-6 space-y-2.5">
+          <span class="tag-pill tag-gold font-mono-code text-[10px] font-bold">NETWORKING</span>
+          <h3 class="text-lg font-bold">Foundations of VLANs &amp; Campus Networks</h3>
+          <p class="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
+            Study notes on networking fundamentals, logical segmentation with Cisco VLAN basics, and campus network structure.
+          </p>
+        </div>
+        <div class="surface-card p-5 sm:p-6 space-y-2.5">
+          <span class="tag-pill tag-gold font-mono-code text-[10px] font-bold">CAREER GROWTH</span>
+          <h3 class="text-lg font-bold">My Path Toward System Administration</h3>
+          <p class="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
+            Reflections on combining software and database foundations with Windows troubleshooting and system administration skills.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------------
+         SECTION 03 / BACKGROUND (Werabe University B.Sc. IT Education)
+         ------------------------------------------------------------------- -->
+    <section id="education" class="space-y-6">
+      <div class="space-y-2">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full font-mono-code text-xs font-bold bg-[var(--accent-gold-soft)] text-[var(--accent-gold-bright)] border border-[var(--accent-gold-border)]">
+          <span>03 / BACKGROUND</span>
+        </div>
+        <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight">
+          Academic <span class="text-[var(--accent-gold-bright)]">Education</span>
+        </h2>
+        <p class="text-sm sm:text-base text-[var(--text-secondary)] max-w-2xl">
+          Undergraduate Information Technology studies at Werabe University, Werabe, Ethiopia.
+        </p>
+      </div>
+
+      <div class="surface-card p-5 sm:p-7 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[var(--border-subtle)] pb-4">
+          <div>
+            <div class="font-mono-code text-xs font-bold text-[var(--accent-gold-bright)]">BACHELOR OF SCIENCE IN INFORMATION TECHNOLOGY (IN PROGRESS)</div>
+            <h3 class="text-xl sm:text-2xl font-extrabold mt-1">Werabe University</h3>
+            <p class="text-xs sm:text-sm text-[var(--text-secondary)] mt-0.5">Fourth-year student · Werabe, Ethiopia</p>
+          </div>
+          <span class="tag-pill tag-gold font-mono-code text-xs font-bold self-start sm:self-center">4TH YEAR · IN PROGRESS</span>
+        </div>
+
+        <div class="space-y-2.5">
+          <div class="font-mono-code text-xs font-bold uppercase tracking-wider text-[var(--text-muted)]">CORE ACADEMIC AREAS COVERED</div>
+          <div class="flex flex-wrap gap-2">
+            <span class="tag-pill font-mono-code text-xs">Programming</span>
+            <span class="tag-pill font-mono-code text-xs">Database Systems</span>
+            <span class="tag-pill font-mono-code text-xs">Web Development</span>
+            <span class="tag-pill font-mono-code text-xs">Computer Networks</span>
+            <span class="tag-pill font-mono-code text-xs">Information Systems</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------------
+         SECTION 04 / CREDENTIALS (Numbered Certificate Cards #01 & #02)
+         ------------------------------------------------------------------- -->
+    <section id="certifications" class="space-y-6">
+      <div class="space-y-2">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full font-mono-code text-xs font-bold bg-[var(--accent-gold-soft)] text-[var(--accent-gold-bright)] border border-[var(--accent-gold-border)]">
+          <span>04 / CREDENTIALS</span>
+        </div>
+        <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight">
+          Verified <span class="text-[var(--accent-gold-bright)]">Certifications</span>
+        </h2>
+        <p class="text-sm sm:text-base text-[var(--text-secondary)] max-w-2xl">
+          Certificates earned through Udacity programs in Ethiopia.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <!-- Certificate #01 -->
+        <div class="surface-card p-5 sm:p-6 space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-mono-code text-xs font-extrabold px-2.5 py-1 rounded-lg bg-[var(--accent-gold-soft)] text-[var(--accent-gold-bright)] border border-[var(--accent-gold-border)]">#01</span>
+            <span class="font-mono-code text-xs text-[var(--text-muted)]">NOVEMBER 20, 2025</span>
+          </div>
+          <div>
+            <h3 class="text-lg sm:text-xl font-bold">Android Developer Fundamentals</h3>
+            <p class="text-xs sm:text-sm text-[var(--text-secondary)] mt-1">
+              Udacity · 5 Million Ethiopian Coders
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="tag-pill font-mono-code text-[11px]">UDACITY</span>
+            <span class="tag-pill font-mono-code text-[11px]">5 MILLION ETHIOPIAN CODERS</span>
+          </div>
+          <div class="pt-2 border-t border-[var(--border-subtle)] flex items-center justify-between text-xs">
+            <span class="font-mono-code font-semibold text-emerald-400">✓ COMPLETED NOV 20, 2025</span>
+            <button type="button" data-cert="Android Developer Fundamentals — Udacity · 5 Million Ethiopian Coders · November 20, 2025" class="cert-detail-btn font-mono-code font-bold text-[var(--accent-gold-bright)] hover:underline">
+              DETAILS ↗
+            </button>
+          </div>
+        </div>
+
+        <!-- Certificate #02 -->
+        <div class="surface-card p-5 sm:p-6 space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-mono-code text-xs font-extrabold px-2.5 py-1 rounded-lg bg-[var(--accent-gold-soft)] text-[var(--accent-gold-bright)] border border-[var(--accent-gold-border)]">#02</span>
+            <span class="font-mono-code text-xs text-[var(--text-muted)]">APRIL 30, 2026</span>
+          </div>
+          <div>
+            <h3 class="text-lg sm:text-xl font-bold">Global Chapters – Ethiopia – Data Fundamentals</h3>
+            <p class="text-xs sm:text-sm text-[var(--text-secondary)] mt-1">
+              Udacity · Global Chapters – Ethiopia
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="tag-pill font-mono-code text-[11px]">UDACITY</span>
+            <span class="tag-pill font-mono-code text-[11px]">DATA FUNDAMENTALS</span>
+          </div>
+          <div class="pt-2 border-t border-[var(--border-subtle)] flex items-center justify-between text-xs">
+            <span class="font-mono-code font-semibold text-emerald-400">✓ COMPLETED APR 30, 2026</span>
+            <button type="button" data-cert="Global Chapters – Ethiopia – Data Fundamentals — Udacity · April 30, 2026" class="cert-detail-btn font-mono-code font-bold text-[var(--accent-gold-bright)] hover:underline">
+              DETAILS ↗
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------------
+         SECTION 05 / CONTACT & FOOTER (Cards, Mailto Form, Live Link & TOP)
+         ------------------------------------------------------------------- -->
+    <section id="contact" class="space-y-6">
+      <div class="space-y-2">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full font-mono-code text-xs font-bold bg-[var(--accent-gold-soft)] text-[var(--accent-gold-bright)] border border-[var(--accent-gold-border)]">
+          <span>05 / CONTACT</span>
+        </div>
+        <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight">
+          Get In <span class="text-[var(--accent-gold-bright)]">Touch</span>
+        </h2>
+        <p class="text-sm sm:text-base text-[var(--text-secondary)] max-w-2xl">
+          Reach out directly by email or phone, view Werabe University on Google Maps, or compose an email via your email client.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left 5 Columns: Contact Cards -->
+        <div class="lg:col-span-5 space-y-3.5">
+          <div class="surface-card p-4 flex items-center justify-between gap-3">
+            <div>
+              <div class="font-mono-code text-[11px] text-[var(--text-muted)]">EMAIL</div>
+              <div class="font-semibold text-sm mt-0.5">adisuoche01@gmail.com</div>
+            </div>
+            <button type="button" data-copy="adisuoche01@gmail.com" class="copy-chip px-3 py-1.5 rounded-lg font-mono-code text-xs btn-secondary">COPY</button>
+          </div>
+
+          <div class="surface-card p-4 flex items-center justify-between gap-3">
+            <div>
+              <div class="font-mono-code text-[11px] text-[var(--text-muted)]">PHONE</div>
+              <div class="font-semibold text-sm mt-0.5">+251 930 156 102</div>
+            </div>
+            <button type="button" data-copy="+251 930 156 102" class="copy-chip px-3 py-1.5 rounded-lg font-mono-code text-xs btn-secondary">COPY</button>
+          </div>
+
+          <div class="surface-card p-4 flex items-center justify-between gap-3">
+            <div>
+              <div class="font-mono-code text-[11px] text-[var(--text-muted)]">LOCATION</div>
+              <div class="font-semibold text-sm mt-0.5">Werabe University, Werabe, Ethiopia</div>
+            </div>
+            <a
+              href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ7aIFDZQJsxcR9tlm6F-VhW4"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="px-3 py-1.5 rounded-lg font-mono-code text-xs btn-secondary shrink-0"
+            >
+              MAPS ↗
+            </a>
+          </div>
+
+          <div class="surface-card p-4 flex items-center justify-between gap-3">
+            <div>
+              <div class="font-mono-code text-[11px] text-[var(--text-muted)]">LIVE PORTFOLIO LINK</div>
+              <div class="font-semibold text-sm mt-0.5">https://is.gd/Adisu_Web</div>
+            </div>
+            <a
+              href="https://is.gd/Adisu_Web"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="px-3 py-1.5 rounded-lg font-mono-code text-xs btn-secondary shrink-0"
+            >
+              OPEN ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Right 7 Columns: Mailto Message Form (Opens user's email client, does not store messages) -->
+        <div class="lg:col-span-7">
+          <form id="contactForm" class="surface-card p-5 sm:p-6 space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-mono-code text-xs font-bold text-[var(--accent-gold-bright)]">DIRECT MAILTO COMPOSER</span>
+              <span class="font-mono-code text-[10px] text-[var(--text-muted)]">OPENS EMAIL CLIENT · NO DATA STORED</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="senderName" class="block font-mono-code text-xs font-semibold mb-1.5 text-[var(--text-secondary)]">YOUR NAME *</label>
+                <input id="senderName" type="text" required placeholder="Your full name" class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-[var(--bg-elevated)] border border-[var(--border-subtle)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--accent-gold-border)]" />
+              </div>
+              <div>
+                <label for="senderEmail" class="block font-mono-code text-xs font-semibold mb-1.5 text-[var(--text-secondary)]">YOUR EMAIL *</label>
+                <input id="senderEmail" type="email" required placeholder="you@example.com" class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-[var(--bg-elevated)] border border-[var(--border-subtle)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--accent-gold-border)]" />
+              </div>
+            </div>
+
+            <div>
+              <label for="senderSubject" class="block font-mono-code text-xs font-semibold mb-1.5 text-[var(--text-secondary)]">SUBJECT / ROLE CONTEXT</label>
+              <input id="senderSubject" type="text" placeholder="Web / Database Project, IT Support, or Role" class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-[var(--bg-elevated)] border border-[var(--border-subtle)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--accent-gold-border)]" />
+            </div>
+
+            <div>
+              <label for="senderMessage" class="block font-mono-code text-xs font-semibold mb-1.5 text-[var(--text-secondary)]">YOUR MESSAGE *</label>
+              <textarea id="senderMessage" rows="4" required placeholder="Write your message to open in your default mail application..." class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-[var(--bg-elevated)] border border-[var(--border-subtle)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--accent-gold-border)]"></textarea>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+              <span id="contactStatus" class="font-mono-code text-xs text-[var(--accent-gold-bright)]"></span>
+              <button type="submit" class="px-5 py-3 rounded-xl font-mono-code text-xs font-bold btn-gold">
+                OPEN IN EMAIL CLIENT ↗
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         FOOTER WITH TOP BUTTON
+         ===================================================================== -->
+    <footer class="pt-8 border-t border-[var(--border-subtle)] flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-center sm:text-left">
+        <div class="font-mono-code text-xs font-bold tracking-wider uppercase text-[var(--text-primary)]">
+          ADISU OCHE ZEMEDKUN · FOURTH-YEAR IT STUDENT · WERABE UNIVERSITY
+        </div>
+        <div class="font-mono-code text-[11px] text-[var(--text-muted)] mt-1">
+          adisuoche01@gmail.com · +251 930 156 102 · Werabe, Ethiopia
+        </div>
+      </div>
+
+      <a href="#top" class="no-print px-4 py-2.5 rounded-xl font-mono-code text-xs font-bold btn-secondary inline-flex items-center gap-1.5">
+        <span>↑ TOP</span>
+      </a>
+    </footer>
+  </main>
+
+  <!-- =====================================================================
+       RESUME / CV MODAL (Printable & Downloadable via Browser Print-to-PDF)
+       ===================================================================== -->
+  <div id="resumeModal" class="fixed inset-0 z-50 hidden no-print" role="dialog" aria-modal="true" aria-label="Curriculum Vitae">
+    <div id="resumeBackdrop" class="fixed inset-0 drawer-backdrop"></div>
+    <div class="fixed inset-0 flex items-center justify-center p-4 overflow-y-auto">
+      <div class="relative z-10 w-full max-w-2xl surface-card p-6 sm:p-8 space-y-5 max-h-[90vh] overflow-y-auto">
+        <div class="flex items-start justify-between gap-4 border-b border-[var(--border-subtle)] pb-4">
+          <div>
+            <div class="font-mono-code text-xs font-bold text-[var(--accent-gold-bright)]">CURRICULUM VITAE</div>
+            <h3 class="text-2xl font-extrabold mt-0.5">Adisu Oche Zemedkun</h3>
+            <p class="text-xs sm:text-sm text-[var(--text-secondary)]">Fourth-Year IT Student · Werabe University, Werabe, Ethiopia</p>
+            <p class="font-mono-code text-xs text-[var(--text-muted)] mt-0.5">adisuoche01@gmail.com · +251 930 156 102 · https://is.gd/Adisu_Web</p>
+          </div>
+          <button id="closeResumeBtn" type="button" aria-label="Close Resume Modal" class="w-9 h-9 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] font-bold text-sm">✕</button>
+        </div>
+
+        <div class="space-y-4 text-xs sm:text-sm text-[var(--text-secondary)]">
+          <div>
+            <h4 class="font-mono-code text-xs font-bold uppercase text-[var(--text-primary)] mb-1">Profile &amp; Goal</h4>
+            <p>Fourth-Year IT Student at Werabe University, Ethiopia. Focus: Frontend &amp; Backend. Projects: Web &amp; Database Systems. Career Goal: System Administrator. Core traits: Problem Solving, Continuous Learning, Team Collaboration, Technology Enthusiast.</p>
+          </div>
+
+          <div>
+            <h4 class="font-mono-code text-xs font-bold uppercase text-[var(--text-primary)] mb-1">Education</h4>
+            <p><strong>Werabe University</strong> — Bachelor of Science in Information Technology (in progress). Fourth-year student · Werabe, Ethiopia. Covering programming, database systems, web development, computer networks and information systems.</p>
+          </div>
+
+          <div>
+            <h4 class="font-mono-code text-xs font-bold uppercase text-[var(--text-primary)] mb-1">Skills</h4>
+            <ul class="list-disc pl-5 space-y-1">
+              <li><strong>Frontend Development:</strong> HTML5, CSS3, JavaScript, Responsive Design</li>
+              <li><strong>Backend &amp; Programming:</strong> PHP, Java, C#, VB.NET</li>
+              <li><strong>Database Technologies:</strong> MySQL, SQL, phpMyAdmin, Database Design</li>
+              <li><strong>Networking &amp; Systems:</strong> Networking Basics, Cisco VLAN Basics, Windows Troubleshooting</li>
+              <li><strong>Tools &amp; Version Control:</strong> VS Code, XAMPP, Git, GitHub</li>
+              <li><strong>Mobile &amp; Other Tools:</strong> Android Studio, Sketchware Pro</li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-mono-code text-xs font-bold uppercase text-[var(--text-primary)] mb-1">Projects</h4>
+            <ul class="list-disc pl-5 space-y-1">
+              <li><strong>Bank Management System</strong> (Database Application · MySQL, Programming)</li>
+              <li><strong>Library Management System</strong> (Web Application · MySQL, PHP)</li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-mono-code text-xs font-bold uppercase text-[var(--text-primary)] mb-1">Services &amp; Capabilities</h4>
+            <p>Frontend Web Development, Backend Application Development, Database Development, IT Support Fundamentals, Networking Fundamentals, Website Maintenance.</p>
+          </div>
+
+          <div>
+            <h4 class="font-mono-code text-xs font-bold uppercase text-[var(--text-primary)] mb-1">Certificates</h4>
+            <ul class="list-disc pl-5 space-y-1">
+              <li>Android Developer Fundamentals — Udacity · 5 Million Ethiopian Coders (November 20, 2025)</li>
+              <li>Global Chapters – Ethiopia – Data Fundamentals — Udacity (April 30, 2026)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pt-4 border-t border-[var(--border-subtle)] flex flex-wrap items-center justify-end gap-2.5">
+          <button id="printResumeBtn" type="button" class="px-4 py-2.5 rounded-xl font-mono-code text-xs font-bold btn-gold">PRINT / DOWNLOAD PDF</button>
+          <button id="closeResumeBtnFooter" type="button" class="px-4 py-2.5 rounded-xl font-mono-code text-xs btn-secondary">CLOSE</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       TOAST / STATUS NOTIFICATION BANNER (Replaces native alert())
+       ===================================================================== -->
+  <div id="toastBanner" class="fixed bottom-5 right-5 z-50 hidden no-print max-w-sm surface-card px-4 py-3 border-[var(--accent-gold-border)]">
+    <div class="flex items-center gap-2.5">
+      <span class="w-2.5 h-2.5 rounded-full bg-[var(--accent-gold-bright)] shrink-0"></span>
+      <p id="toastMessage" class="font-mono-code text-xs font-semibold text-[var(--text-primary)]"></p>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       EMBEDDED JAVASCRIPT (Projects Data, Filtering, Tabs, Mailto, Theme)
+       ===================================================================== -->
+  <script>
+    (function () {
+      "use strict";
+
+      /* -------------------------------------------------------------------
+         1. PROJECTS DATASET (Exact projects from https://is.gd/Adisu_Web)
+         ------------------------------------------------------------------- */
+      const PROJECTS = [
+        {
+          id: "bank-management-system",
+          title: "Bank Management System",
+          categories: ["DATABASE APPLICATION", "MYSQL"],
+          badge: "DATABASE APPLICATION",
+          summary:
+            "Database application built around structured data management and programming logic using MySQL.",
+          stack: ["Database Application", "MySQL", "Programming"],
+          metric: "MySQL & Programming"
+        },
+        {
+          id: "library-management-system",
+          title: "Library Management System",
+          categories: ["WEB APPLICATION", "MYSQL", "PHP"],
+          badge: "WEB APPLICATION",
+          summary:
+            "Web application designed for managing library records with server-side PHP and MySQL database integration.",
+          stack: ["Web Application", "MySQL", "PHP"],
+          metric: "MySQL & PHP"
+        }
+      ];
+
+      /* -------------------------------------------------------------------
+         2. TOAST NOTIFICATION HELPER
+         ------------------------------------------------------------------- */
+      let toastTimeout = null;
+      function showToast(message) {
+        const banner = document.getElementById("toastBanner");
+        const textEl = document.getElementById("toastMessage");
+        if (!banner || !textEl) return;
+
+        textEl.textContent = message;
+        banner.classList.remove("hidden");
+
+        if (toastTimeout) clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => {
+          banner.classList.add("hidden");
+        }, 3200);
+      }
+
+      /* -------------------------------------------------------------------
+         3. RENDER & FILTER PROJECTS
+         ------------------------------------------------------------------- */
+      let activeCategory = "ALL";
+      let searchQuery = "";
+
+      function renderProjects() {
+        const grid = document.getElementById("projectsGrid");
+        if (!grid) return;
+
+        const normalizedQuery = searchQuery.trim().toLowerCase();
+
+        const filtered = PROJECTS.filter((proj) => {
+          const matchesCat =
+            activeCategory === "ALL" || proj.categories.includes(activeCategory);
+
+          const matchesSearch =
+            !normalizedQuery ||
+            proj.title.toLowerCase().includes(normalizedQuery) ||
+            proj.summary.toLowerCase().includes(normalizedQuery) ||
+            proj.stack.some((t) => t.toLowerCase().includes(normalizedQuery)) ||
+            proj.categories.some((c) => c.toLowerCase().includes(normalizedQuery));
+
+          return matchesCat && matchesSearch;
+        });
+
+        if (filtered.length === 0) {
+          grid.innerHTML = `
+            <div class="col-span-full surface-card p-8 text-center space-y-2">
+              <div class="font-mono-code text-sm font-bold text-[var(--accent-gold-bright)]">NO MATCHING PROJECTS</div>
+              <p class="text-xs sm:text-sm text-[var(--text-muted)]">Try clearing your search or selecting another category filter.</p>
+            </div>
+          `;
+          return;
+        }
+
+        grid.innerHTML = filtered
+          .map((proj) => {
+            const catChips = proj.categories
+              .map(
+                (c) =>
+                  `<span class="tag-pill tag-gold font-mono-code text-[10px] font-bold">${escapeHtml(c)}</span>`
+              )
+              .join("");
+
+            const stackChips = proj.stack
+              .map(
+                (tech) =>
+                  `<span class="tag-pill font-mono-code text-[11px]">${escapeHtml(tech)}</span>`
+              )
+              .join("");
+
+            return `
+              <article class="surface-card p-5 sm:p-6 flex flex-col justify-between space-y-4">
+                <div class="space-y-3">
+                  <div class="flex items-center justify-between gap-2 flex-wrap">
+                    <div class="flex flex-wrap gap-1.5">${catChips}</div>
+                    <span class="font-mono-code text-xs text-[var(--text-muted)]">${escapeHtml(proj.metric)}</span>
+                  </div>
+
+                  <h3 class="text-lg sm:text-xl font-bold leading-snug text-[var(--text-primary)]">
+                    ${escapeHtml(proj.title)}
+                  </h3>
+
+                  <p class="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
+                    ${escapeHtml(proj.summary)}
+                  </p>
+                </div>
+
+                <div class="space-y-3 pt-2">
+                  <div class="flex flex-wrap gap-1.5">${stackChips}</div>
+
+                  <div class="pt-3 border-t border-[var(--border-subtle)] flex items-center justify-between gap-2 text-xs">
+                    <span class="font-mono-code font-semibold text-[var(--accent-gold-bright)]">● ${escapeHtml(proj.badge)}</span>
+                    <span class="font-mono-code text-[11px] text-[var(--text-muted)]">Adisu.Dev</span>
+                  </div>
+                </div>
+              </article>
+            `;
+          })
+          .join("");
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      /* -------------------------------------------------------------------
+         4. CAPABILITIES TABS (Skills / Services / Learning Journal)
+         ------------------------------------------------------------------- */
+      function initCapabilityTabs() {
+        const tabButtons = document.querySelectorAll("#capabilityTabsBar [data-cap-tab]");
+        const panels = {
+          SKILLS: document.getElementById("capTabSkills"),
+          SERVICES: document.getElementById("capTabServices"),
+          JOURNAL: document.getElementById("capTabJournal")
+        };
+
+        tabButtons.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const selected = btn.getAttribute("data-cap-tab");
+            if (!selected) return;
+
+            tabButtons.forEach((b) => {
+              const isActive = b === btn;
+              b.classList.toggle("active", isActive);
+              b.setAttribute("aria-selected", String(isActive));
+            });
+
+            Object.keys(panels).forEach((key) => {
+              if (panels[key]) {
+                panels[key].classList.toggle("hidden", key !== selected);
+              }
+            });
+          });
+        });
+      }
+
+      /* -------------------------------------------------------------------
+         5. THEME TOGGLE (Dark / Light)
+         ------------------------------------------------------------------- */
+      function initTheme() {
+        const html = document.documentElement;
+        const btn = document.getElementById("themeToggleBtn");
+        const icon = document.getElementById("themeIcon");
+
+        let savedTheme = "dark";
+        try {
+          savedTheme = localStorage.getItem("adisu_portfolio_theme") || "dark";
+        } catch (err) {
+          savedTheme = "dark";
+        }
+
+        applyTheme(savedTheme);
+
+        function applyTheme(mode) {
+          html.setAttribute("data-theme", mode);
+          if (icon) {
+            icon.textContent = mode === "dark" ? "☀️" : "🌙";
+          }
+          try {
+            localStorage.setItem("adisu_portfolio_theme", mode);
+          } catch (err) {
+            // Ignore storage restrictions
+          }
+        }
+
+        if (btn) {
+          btn.addEventListener("click", () => {
+            const current = html.getAttribute("data-theme") || "dark";
+            const next = current === "dark" ? "light" : "dark";
+            applyTheme(next);
+            showToast(`Switched to ${next.toUpperCase()} mode`);
+          });
+        }
+      }
+
+      /* -------------------------------------------------------------------
+         6. MOBILE DRAWER & RESUME MODAL CONTROLS
+         ------------------------------------------------------------------- */
+      function initOverlays() {
+        const drawer = document.getElementById("navDrawer");
+        const openDrawerBtn = document.getElementById("mobileMenuBtn");
+        const closeDrawerBtn = document.getElementById("closeDrawerBtn");
+        const drawerBackdrop = document.getElementById("drawerBackdrop");
+        const drawerLinks = document.querySelectorAll(".drawer-link");
+
+        function setDrawerOpen(isOpen) {
+          if (!drawer) return;
+          drawer.classList.toggle("hidden", !isOpen);
+        }
+
+        if (openDrawerBtn) openDrawerBtn.addEventListener("click", () => setDrawerOpen(true));
+        if (closeDrawerBtn) closeDrawerBtn.addEventListener("click", () => setDrawerOpen(false));
+        if (drawerBackdrop) drawerBackdrop.addEventListener("click", () => setDrawerOpen(false));
+        drawerLinks.forEach((link) => {
+          link.addEventListener("click", () => setDrawerOpen(false));
+        });
+
+        const resumeModal = document.getElementById("resumeModal");
+        const openResumeTriggers = [
+          document.getElementById("openResumeTopBtn"),
+          document.getElementById("openResumeHeroBtn"),
+          document.getElementById("openResumeDrawerBtn")
+        ];
+        const closeResumeTriggers = [
+          document.getElementById("closeResumeBtn"),
+          document.getElementById("closeResumeBtnFooter"),
+          document.getElementById("resumeBackdrop")
+        ];
+        const printResumeBtn = document.getElementById("printResumeBtn");
+
+        function setResumeOpen(isOpen) {
+          if (!resumeModal) return;
+          resumeModal.classList.toggle("hidden", !isOpen);
+        }
+
+        openResumeTriggers.forEach((btn) => {
+          if (btn) {
+            btn.addEventListener("click", () => {
+              setDrawerOpen(false);
+              setResumeOpen(true);
+            });
+          }
+        });
+
+        closeResumeTriggers.forEach((el) => {
+          if (el) {
+            el.addEventListener("click", () => setResumeOpen(false));
+          }
+        });
+
+        if (printResumeBtn) {
+          printResumeBtn.addEventListener("click", () => {
+            window.print();
+          });
+        }
+
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape") {
+            setDrawerOpen(false);
+            setResumeOpen(false);
+          }
+        });
+      }
+
+      /* -------------------------------------------------------------------
+         7. INTERACTIVE CONTROLS (Filters, Copy Chips, Cert Details, Mailto)
+         ------------------------------------------------------------------- */
+      function initInteractions() {
+        const filterButtons = document.querySelectorAll("#projectFilterBar .filter-btn");
+        filterButtons.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            filterButtons.forEach((b) => b.classList.remove("active"));
+            btn.classList.add("active");
+            activeCategory = btn.getAttribute("data-filter") || "ALL";
+            renderProjects();
+          });
+        });
+
+        const searchInput = document.getElementById("projectSearchInput");
+        if (searchInput) {
+          searchInput.addEventListener("input", (e) => {
+            searchQuery = e.target.value || "";
+            renderProjects();
+          });
+        }
+
+        // Copy contact values using execCommand fallback safe for iframes
+        document.querySelectorAll(".copy-chip").forEach((chip) => {
+          chip.addEventListener("click", () => {
+            const val = chip.getAttribute("data-copy") || "";
+            if (!val) return;
+            try {
+              const tempInput = document.createElement("input");
+              tempInput.value = val;
+              document.body.appendChild(tempInput);
+              tempInput.select();
+              document.execCommand("copy");
+              document.body.removeChild(tempInput);
+              showToast(`Copied: ${val}`);
+            } catch (err) {
+              showToast(`Contact: ${val}`);
+            }
+          });
+        });
+
+        // Certificate details toast
+        document.querySelectorAll(".cert-detail-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const info = btn.getAttribute("data-cert") || "Verified Certification";
+            showToast(info);
+          });
+        });
+
+        // Mailto message composer (opens user's mail client without storing messages)
+        const contactForm = document.getElementById("contactForm");
+        const contactStatus = document.getElementById("contactStatus");
+        if (contactForm) {
+          contactForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const name = document.getElementById("senderName").value.trim();
+            const email = document.getElementById("senderEmail").value.trim();
+            const subjectInput = document.getElementById("senderSubject").value.trim();
+            const message = document.getElementById("senderMessage").value.trim();
+
+            if (!name || !email || !message) {
+              showToast("Please fill in your name, email, and message.");
+              return;
+            }
+
+            const subjectText = subjectInput || "Portfolio Inquiry — Adisu Oche Zemedkun";
+            const bodyText = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+            const mailtoUrl = `mailto:adisuoche01@gmail.com?subject=${encodeURIComponent(subjectText)}&body=${encodeURIComponent(bodyText)}`;
+
+            if (contactStatus) {
+              contactStatus.textContent = "Opening your email client...";
+            }
+            window.location.href = mailtoUrl;
+            showToast("Opened mail client for adisuoche01@gmail.com");
+          });
+        }
+      }
+
+      /* -------------------------------------------------------------------
+         8. INITIALIZE APPLICATION
+         ------------------------------------------------------------------- */
+      document.addEventListener("DOMContentLoaded", () => {
+        initTheme();
+        renderProjects();
+        initCapabilityTabs();
+        initOverlays();
+        initInteractions();
+      });
+    })();
+  </script>
+</body>
+</html>
